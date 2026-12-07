@@ -23,7 +23,7 @@ dotenv-python==0.0.1
 duckdb==0.9.2
 exceptiongroup==1.2.0
 executing==2.0.1
-filelock==3.13.4
+filelock==4.3.0
 fiona==1.9.6
 folium==0.16.0
 fonttools==4.51.0
